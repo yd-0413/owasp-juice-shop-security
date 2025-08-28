@@ -1,5 +1,5 @@
 # owasp-juice-shop-security
-Applied knowledge from Google Cybersecurity, Cisco Cybersecurity, and AWS Cloud Practitioner certifications to complete multiple OWASP Juice Shop challenges (SQLi, XSS, broken authentication, input tampering). Includes proof of completion.
+Hands-on security project using OWASP Juice Shop, applying concepts from my Google, Cisco, and AWS certifications. Completed challenges in SQLi, XSS, and authentication exploits, bridging certification theory with real-world penetration testing.
 
 ## About
 After completing my certifications:
@@ -17,8 +17,7 @@ I applied my knowledge in a hands-on project using **OWASP Juice Shop** — an i
   - Broken Authentication  
   - Input Validation & Request Manipulation  
 
-## Rewards
-Proof of completion:  
+## Proof of Completion
 
 <img width="1868" height="226" alt="image" src="https://github.com/user-attachments/assets/a93df2e5-3468-495a-a321-17592928cb5b" />
 
@@ -27,7 +26,12 @@ Proof of completion:
 - Web application penetration testing  
 - Secure coding awareness  
 - Practical exposure to OWASP Top 10 vulnerabilities  
-- Bridging certification theory with real-world exploitation  
+- Bridging certification theory with real-world exploitation
+
+## Future improvements
+- Complete more intermediate & advanced challenges  
+- Explore automation with scripts/tools for vulnerability detection  
+- Document remediation techniques alongside exploits 
 
 ## Takeaway
 OWASP Juice Shop is known for being **intentionally difficult** — even the “beginner” challenges simulate real-world attack scenarios.  
